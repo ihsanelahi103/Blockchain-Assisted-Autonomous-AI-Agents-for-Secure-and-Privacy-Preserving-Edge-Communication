@@ -1,0 +1,14 @@
+# Secrets - never upload
+deployer_key.txt
+*.key
+*.pem
+*.crt
+.env
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+# Logs
+*.log
+._*
